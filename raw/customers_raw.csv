@@ -1,0 +1,8 @@
+customer_id,name,age,city,signup_date,purchase_amount
+1, Alice ,25,New York,2024-01-05,100
+2,Bob,,Los Angeles,01/10/2024,200
+3,Charlie,30,Chicago,2024/02/15,150
+4,Alice,25,New York,2024-01-05,100
+5,David,-5,Houston,2024-03-01,abc
+6,Eve,40,,2024-04-12,300
+7, Frank,35,Seattle,2024-05-20,250
